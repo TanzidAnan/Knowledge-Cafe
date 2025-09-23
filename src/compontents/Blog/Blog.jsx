@@ -1,28 +1,29 @@
 import PropTypes from 'prop-types';
-
+import { FaRegBookmark } from "react-icons/fa";
 
 const Blog = ({ blog }) => {
     console.log(blog);
     const { title, cover_image, author, img, time, hashtags, reading_time } = blog
     return (
-        <div>
-            <img className='h-[70vh] w-full' src={cover_image} alt={`cover picture of the title ${title}`} />
-            <div className='flex justify-between'>
+        <div className='mb-20 '>
+            <img className='h-[70vh] w-full rounded mb-8' src={cover_image} alt={`cover picture of the title ${title}`} />
+            <div className='flex justify-between mb-8'>
                 <div className='flex '>
                     <img className='w-14 rounded-full' src={img} alt="" />
                     <div className='ml-3'>
                         <h4 className='text-lg'>{author}</h4>
-                        <p>{time} Menatis</p>
+                        <p>{time} minutes</p>
                     </div>
                 </div>
-                <div>
+                <div className='flex items-center justify-center gap-3'>
                     <h4><span>{reading_time}</span>min read</h4>
+                    <button className='text-2xl text-red-600'><FaRegBookmark /></button>
                 </div>
             </div>
             <h2 className='text-4xl'>{title}</h2>
             <p>
                 {
-                    hashtags.map(hash => <span><a href="">{hash}</a></span>)
+                    hashtags.map(hash => <span><a href=""> {hash}</a></span>)
                 }
             </p>
         </div>
