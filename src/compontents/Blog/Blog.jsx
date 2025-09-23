@@ -1,7 +1,7 @@
 import PropTypes from 'prop-types';
 import { FaRegBookmark } from "react-icons/fa";
 
-const Blog = ({ blog,handleAddBookmark }) => {
+const Blog = ({ blog,handleAddBookmark,handleMarkAsRead }) => {
     console.log(blog);
     const { title, cover_image, author, img, time, hashtags, reading_time } = blog
     return (
@@ -26,6 +26,7 @@ const Blog = ({ blog,handleAddBookmark }) => {
                     hashtags.map(hash => <span><a href=""> {hash}</a></span>)
                 }
             </p>
+            <p onClick={() =>handleMarkAsRead(time)} className='text-pink-500 text-xl underline'>Mark As Read</p>
         </div>
     );
 };

@@ -6,7 +6,7 @@
     "author": "Aisha Rahman",
     "img": "https://randomuser.me/api/portraits/women/45.jpg",
     "posted_date": "2025-08-12",
-    "time": "07:25",
+    "time": 7,
     "hashtags": ["#travel", "#photography", "#nature"],
     "reading_time": 6
   },
@@ -17,7 +17,7 @@
     "author": "Rafiq Hasan",
     "img": "https://randomuser.me/api/portraits/men/32.jpg",
     "posted_date": "2025-09-05",
-    "time": "10:40",
+    "time": 10,
     "hashtags": ["#food", "#tea", "#lifestyle"],
     "reading_time": 4
   },
@@ -28,7 +28,7 @@
     "author": "Mina Chowdhury",
     "img": "https://randomuser.me/api/portraits/women/12.jpg",
     "posted_date": "2025-07-28",
-    "time": "18:05",
+    "time": 18,
     "hashtags": ["#cycling", "#citylife", "#health"],
     "reading_time": 7
   },
@@ -39,7 +39,7 @@
     "author": "Tanzid Anan",
     "img": "https://randomuser.me/api/portraits/men/14.jpg",
     "posted_date": "2025-06-15",
-    "time": "14:12",
+    "time": 14,
     "hashtags": ["#design", "#uiux", "#mobile"],
     "reading_time": 5
   },
@@ -50,7 +50,7 @@
     "author": "Sofia Karim",
     "img": "https://randomuser.me/api/portraits/women/67.jpg",
     "posted_date": "2025-05-03",
-    "time": "09:00",
+    "time": 9,
     "hashtags": ["#gardening", "#bonsai", "#plants"],
     "reading_time": 8
   },
@@ -61,7 +61,7 @@
     "author": "Imran Siddique",
     "img": "https://randomuser.me/api/portraits/men/56.jpg",
     "posted_date": "2025-09-10",
-    "time": "16:30",
+    "time": 16,
     "hashtags": ["#adventure", "#weekend", "#outdoors"],
     "reading_time": 6
   },
@@ -72,7 +72,7 @@
     "author": "Nadia Faruque",
     "img": "https://randomuser.me/api/portraits/women/28.jpg",
     "posted_date": "2025-04-22",
-    "time": "12:15",
+    "time": 12,
     "hashtags": ["#cooking", "#minimal", "#recipes"],
     "reading_time": 3
   },
@@ -83,7 +83,7 @@
     "author": "Zakir Hossain",
     "img": "https://randomuser.me/api/portraits/men/77.jpg",
     "posted_date": "2025-03-30",
-    "time": "06:50",
+    "time": 6,
     "hashtags": ["#birds", "#wildlife", "#hobby"],
     "reading_time": 5
   },
@@ -94,7 +94,7 @@
     "author": "Lina Rahim",
     "img": "https://randomuser.me/api/portraits/women/19.jpg",
     "posted_date": "2025-02-14",
-    "time": "11:00",
+    "time": 11,
     "hashtags": ["#finance", "#budget", "#tips"],
     "reading_time": 4
   },
@@ -105,7 +105,7 @@
     "author": "Farhan Ali",
     "img": "https://randomuser.me/api/portraits/men/21.jpg",
     "posted_date": "2025-01-05",
-    "time": "15:45",
+    "time": 15,
     "hashtags": ["#art", "#sketch", "#urban"],
     "reading_time": 7
   }
