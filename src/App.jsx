@@ -9,16 +9,17 @@ function App() {
   const [bookmark,setBookmark] =useState([]);
   
   const handleAddBookmark =(blog) =>{
-    console.log(blog)
+    const newBookMark =[...bookmark,blog];
+    setBookmark(newBookMark)
   }
 
   return (
     <>
       <div className='w-10/12 mx-auto'>
         <Header></Header>
-        <div className='md:flex '>
+        <div className='md:flex gap-10'>
           <Blogs handleAddBookmark={handleAddBookmark}></Blogs>
-          <BookMarks></BookMarks>
+          <BookMarks bookmark={bookmark}></BookMarks>
         </div>
       </div>
 

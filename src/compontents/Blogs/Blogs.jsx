@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import Blog from '../Blog/Blog';
+import PropTypes from 'prop-types';
 
 const Blogs = ({handleAddBookmark}) => {
 
@@ -12,7 +13,7 @@ const Blogs = ({handleAddBookmark}) => {
 
     return (
         <div className='w-2/3'>
-            <h3 className='text-3xl font-bold'>All blog :{blogs.length}</h3>
+            <h3 className='text-3xl font-bold my-3'>All blog :{blogs.length}</h3>
             {
                 blogs.map(blog => <Blog
                     key={blog.id}
@@ -23,5 +24,9 @@ const Blogs = ({handleAddBookmark}) => {
         </div>
     );
 };
+
+Blogs.PropTypes={
+    handleAddBookmark:PropTypes.func.isRequired
+}
 
 export default Blogs;
