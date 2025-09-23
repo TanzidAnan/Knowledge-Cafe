@@ -1,6 +1,7 @@
 
 import './App.css'
 import Blogs from './compontents/Blogs/Blogs'
+import BookMarks from './compontents/BookMarks/BookMarks'
 import Header from './compontents/Header/Header'
 
 function App() {
@@ -9,7 +10,10 @@ function App() {
     <>
       <div className='w-10/12 mx-auto'>
         <Header></Header>
-        <Blogs></Blogs>
+        <div className='md:flex '>
+          <Blogs></Blogs>
+          <BookMarks></BookMarks>
+        </div>
       </div>
 
 
