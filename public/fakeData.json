@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "cover_image": "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0",
+    "title": "Morning Light in the Valley",
+    "author": "Aisha Rahman",
+    "img": "https://randomuser.me/api/portraits/women/45.jpg",
+    "posted_date": "2025-08-12",
+    "time": "07:25",
+    "hashtags": ["#travel", "#photography", "#nature"],
+    "reading_time": 6
+  },
+  {
+    "id": 2,
+    "cover_image": "https://images.unsplash.com/photo-1513639725746-c5d3e861f32a",
+    "title": "How to Brew the Perfect Tea",
+    "author": "Rafiq Hasan",
+    "img": "https://randomuser.me/api/portraits/men/32.jpg",
+    "posted_date": "2025-09-05",
+    "time": "10:40",
+    "hashtags": ["#food", "#tea", "#lifestyle"],
+    "reading_time": 4
+  },
+  {
+    "id": 3,
+    "cover_image": "https://images.unsplash.com/photo-1520975922071-c0e1f1fc8f6d",
+    "title": "City Cycling: Routes & Safety",
+    "author": "Mina Chowdhury",
+    "img": "https://randomuser.me/api/portraits/women/12.jpg",
+    "posted_date": "2025-07-28",
+    "time": "18:05",
+    "hashtags": ["#cycling", "#citylife", "#health"],
+    "reading_time": 7
+  },
+  {
+    "id": 4,
+    "cover_image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Designing Simple UI for Mobile",
+    "author": "Tanzid Anan",
+    "img": "https://randomuser.me/api/portraits/men/14.jpg",
+    "posted_date": "2025-06-15",
+    "time": "14:12",
+    "hashtags": ["#design", "#uiux", "#mobile"],
+    "reading_time": 5
+  },
+  {
+    "id": 5,
+    "cover_image": "https://images.unsplash.com/photo-1562004760-aceed7bb0fe3",
+    "title": "A Beginner's Guide to Bonsai",
+    "author": "Sofia Karim",
+    "img": "https://randomuser.me/api/portraits/women/67.jpg",
+    "posted_date": "2025-05-03",
+    "time": "09:00",
+    "hashtags": ["#gardening", "#bonsai", "#plants"],
+    "reading_time": 8
+  },
+  {
+    "id": 6,
+    "cover_image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "title": "Microadventures: Weekend Plans",
+    "author": "Imran Siddique",
+    "img": "https://randomuser.me/api/portraits/men/56.jpg",
+    "posted_date": "2025-09-10",
+    "time": "16:30",
+    "hashtags": ["#adventure", "#weekend", "#outdoors"],
+    "reading_time": 6
+  },
+  {
+    "id": 7,
+    "cover_image": "https://images.unsplash.com/photo-1543353071-873f17a7a088",
+    "title": "Minimal Recipes: 5 Ingredients",
+    "author": "Nadia Faruque",
+    "img": "https://randomuser.me/api/portraits/women/28.jpg",
+    "posted_date": "2025-04-22",
+    "time": "12:15",
+    "hashtags": ["#cooking", "#minimal", "#recipes"],
+    "reading_time": 3
+  },
+  {
+    "id": 8,
+    "cover_image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "title": "Intro to Birdwatching",
+    "author": "Zakir Hossain",
+    "img": "https://randomuser.me/api/portraits/men/77.jpg",
+    "posted_date": "2025-03-30",
+    "time": "06:50",
+    "hashtags": ["#birds", "#wildlife", "#hobby"],
+    "reading_time": 5
+  },
+  {
+    "id": 9,
+    "cover_image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
+    "title": "Save More: Budgeting Tips",
+    "author": "Lina Rahim",
+    "img": "https://randomuser.me/api/portraits/women/19.jpg",
+    "posted_date": "2025-02-14",
+    "time": "11:00",
+    "hashtags": ["#finance", "#budget", "#tips"],
+    "reading_time": 4
+  },
+  {
+    "id": 10,
+    "cover_image": "https://images.unsplash.com/photo-1529101091764-c3526daf38fe",
+    "title": "Sketching Urban Scenes",
+    "author": "Farhan Ali",
+    "img": "https://randomuser.me/api/portraits/men/21.jpg",
+    "posted_date": "2025-01-05",
+    "time": "15:45",
+    "hashtags": ["#art", "#sketch", "#urban"],
+    "reading_time": 7
+  }
+]
