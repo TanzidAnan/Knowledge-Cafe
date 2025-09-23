@@ -1,7 +1,7 @@
 import PropTypes from 'prop-types';
 import { FaRegBookmark } from "react-icons/fa";
 
-const Blog = ({ blog }) => {
+const Blog = ({ blog,handleAddBookmark }) => {
     console.log(blog);
     const { title, cover_image, author, img, time, hashtags, reading_time } = blog
     return (
@@ -17,7 +17,7 @@ const Blog = ({ blog }) => {
                 </div>
                 <div className='flex items-center justify-center gap-3'>
                     <h4><span>{reading_time}</span>min read</h4>
-                    <button className='text-2xl text-red-600'><FaRegBookmark /></button>
+                    <button onClick={() =>handleAddBookmark(blog)} className='text-2xl text-red-600'><FaRegBookmark /></button>
                 </div>
             </div>
             <h2 className='text-4xl'>{title}</h2>
